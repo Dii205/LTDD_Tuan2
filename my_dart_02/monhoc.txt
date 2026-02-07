@@ -1,0 +1,5 @@
+1,LT01,Lập trình Dart,3,8.5,9.0
+2,TH01,Thực hành SQL,2,7.0,8.0,9.0
+3,DA01,Quản trị CSDL,4,9.0,8.5
+1,LT02,Lập trình web,3,7.5,8.0
+2,TH02,Mạng máy tính,2,8.0,8.5,9.0
